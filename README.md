@@ -79,17 +79,19 @@ No time for 263 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [MCP foundations](#mcp-foundations) · 44<br><sub>[Spec, SDKs and frameworks](#spec-sdks-and-frameworks) · [Gateways, registries and managers](#gateways-registries-and-managers) · [Other agent protocols](#other-agent-protocols) · [MCP directories](#mcp-directories)</sub>
-- [MCP servers](#mcp-servers) · 74<br><sub>[Developer and infrastructure servers](#developer-and-infrastructure-servers) · [Work and business app servers](#work-and-business-app-servers) · [Notes and knowledge servers](#notes-and-knowledge-servers) · [Creative, CAD and maker servers](#creative-cad-and-maker-servers) · [Other models as tools](#other-models-as-tools)</sub>
-- [Connectors and agent CLIs](#connectors-and-agent-clis) · 20<br><sub>[Integration, auth and wallet platforms](#integration-auth-and-wallet-platforms) · [CLIs built for agents](#clis-built-for-agents)</sub>
-- [Browser agents](#browser-agents) · 41<br><sub>[Autonomous browser agents](#autonomous-browser-agents) · [Browser control for agents](#browser-control-for-agents) · [AI testing and recorded workflows](#ai-testing-and-recorded-workflows)</sub>
-- [Computer and phone use](#computer-and-phone-use) · 37<br><sub>[Desktop computer use](#desktop-computer-use) · [Phone and mobile use](#phone-and-mobile-use)</sub>
-- [Web data for LLMs](#web-data-for-llms) · 29<br><sub>[Crawlers and extractors](#crawlers-and-extractors) · [Search for agents](#search-for-agents) · [Video and social readers](#video-and-social-readers)</sub>
-- [Workflow pipes](#workflow-pipes) · 18<br><sub>[n8n ecosystem](#n8n-ecosystem) · [Workflow template libraries](#workflow-template-libraries)</sub>
+- [MCP foundations](#mcp-foundations) · 44 · AI OS 5/5<br><sub>[Spec, SDKs and frameworks](#spec-sdks-and-frameworks) · [Gateways, registries and managers](#gateways-registries-and-managers) · [Other agent protocols](#other-agent-protocols) · [MCP directories](#mcp-directories)</sub>
+- [MCP servers](#mcp-servers) · 74 · AI OS 5/5<br><sub>[Developer and infrastructure servers](#developer-and-infrastructure-servers) · [Work and business app servers](#work-and-business-app-servers) · [Notes and knowledge servers](#notes-and-knowledge-servers) · [Creative, CAD and maker servers](#creative-cad-and-maker-servers) · [Other models as tools](#other-models-as-tools)</sub>
+- [Connectors and agent CLIs](#connectors-and-agent-clis) · 20 · AI OS 4/5<br><sub>[Integration, auth and wallet platforms](#integration-auth-and-wallet-platforms) · [CLIs built for agents](#clis-built-for-agents)</sub>
+- [Browser agents](#browser-agents) · 41 · AI OS 4/5<br><sub>[Autonomous browser agents](#autonomous-browser-agents) · [Browser control for agents](#browser-control-for-agents) · [AI testing and recorded workflows](#ai-testing-and-recorded-workflows)</sub>
+- [Computer and phone use](#computer-and-phone-use) · 37 · AI OS 4/5<br><sub>[Desktop computer use](#desktop-computer-use) · [Phone and mobile use](#phone-and-mobile-use)</sub>
+- [Web data for LLMs](#web-data-for-llms) · 29 · AI OS 3/5<br><sub>[Crawlers and extractors](#crawlers-and-extractors) · [Search for agents](#search-for-agents) · [Video and social readers](#video-and-social-readers)</sub>
+- [Workflow pipes](#workflow-pipes) · 18 · AI OS 4/5<br><sub>[n8n ecosystem](#n8n-ecosystem) · [Workflow template libraries](#workflow-template-libraries)</sub>
 
 ## MCP foundations
 
 The protocol, SDKs, gateways and directories.
+
+**AI OS Rating 5/5 · Core.** myOS exposes Agent OS and the vault as MCP servers.
 
 ### Spec, SDKs and frameworks
 
@@ -152,6 +154,8 @@ The protocol, SDKs, gateways and directories.
 ## MCP servers
 
 One app or system, plugged into any agent.
+
+**AI OS Rating 5/5 · Core.** Every app the user lives in should be one server away.
 
 ### Developer and infrastructure servers
 
@@ -248,6 +252,8 @@ One app or system, plugged into any agent.
 
 Hundreds of apps behind one door, or one CLI per app.
 
+**AI OS Rating 4/5 · Strong.** Many apps behind one door save setup time.
+
 ### Integration, auth and wallet platforms
 
 - **[nango](https://github.com/NangoHQ/nango)** `★ 13.2k` · **Top pick.** Connects agents and products to 1,000 APIs.
@@ -279,6 +285,8 @@ Hundreds of apps behind one door, or one CLI per app.
 ## Browser agents
 
 Let agents read and act on the web like a person.
+
+**AI OS Rating 4/5 · Strong.** The web is where most tasks start.
 
 ### Autonomous browser agents
 
@@ -336,6 +344,8 @@ Let agents read and act on the web like a person.
 
 When there is no API, agents use the screen.
 
+**AI OS Rating 4/5 · Strong.** When there is no API, CUA drives the Mac.
+
 ### Desktop computer use
 
 - **[cua](https://github.com/trycua/cua)** `★ 32.4k` · **Top pick.** Open-source drivers, cross-OS sandboxes and benchmarks for computer-use agents.
@@ -385,6 +395,8 @@ When there is no API, agents use the screen.
 
 Turn the web into clean, citable context.
 
+**AI OS Rating 3/5 · Useful.** Clean web context helps research jobs.
+
 ### Crawlers and extractors
 
 - **[firecrawl](https://github.com/firecrawl/firecrawl)** `★ 202.2k` · **Top pick.** API for crawling, scraping and searching the web that returns LLM-ready data for agents.
@@ -428,6 +440,8 @@ Turn the web into clean, citable context.
 ## Workflow pipes
 
 Deterministic workflows for the routine, agents for the thinking.
+
+**AI OS Rating 4/5 · Strong.** Deterministic workflows first, agents only for thinking.
 
 ### n8n ecosystem
 
@@ -479,6 +493,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 8 archived repos are left out.
 
