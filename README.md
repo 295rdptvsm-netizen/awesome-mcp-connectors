@@ -126,6 +126,7 @@ The protocol, SDKs, gateways and directories.
 - **[mcp-installer](https://github.com/anaisbetts/mcp-installer)** `★ 1.5k` · MCP server that installs other MCP servers for you.
 - **[agentweave](https://github.com/sauravsingla/agentweave)** `★ 42` · Narrows the candidate tools and agents for MCP and A2A systems before the model call.
 - **[omnimcp](https://github.com/milkymap/omnimcp)** `★ 31` · Semantic router that discovers and runs tools across multiple MCP servers.
+- **[intellicore-a2a-mcp](https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp)** · Hosted MCP and A2A gateway that runs three metered skills and settles each call against prepaid credits (MIT SDK; disclosure: submitted by the maintainer).
 
 ### Other agent protocols
 
